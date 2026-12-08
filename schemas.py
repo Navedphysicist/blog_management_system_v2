@@ -16,4 +16,6 @@ class BlogDisplay(BaseModel):
     class Config:
         from_attributes = True
         
+
+        
     
